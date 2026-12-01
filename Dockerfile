@@ -1,4 +1,4 @@
-FROM archlinux:base-20261122.0.629543
+FROM archlinux:base-20261129.0.632636
 
 ENV container=docker
 
